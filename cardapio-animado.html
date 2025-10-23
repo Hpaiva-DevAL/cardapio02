@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio Digital - Cacau Show</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configuração de cores personalizadas do Tailwind
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cacau: '#4B2E2B',
+            marrom: '#7B4F46',
+            dourado: '#C9A76D',
+            creme: '#E8D9C8',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeInUp {
+      animation: fadeInUp 0.8s ease-out both;
+    }
+  </style>
+</head>
+
+<body class="bg-cacau text-creme font-sans transition-colors duration-700">
+
+  <!-- Botão modo escuro -->
+  <div class="fixed top-4 right-4">
+    <button id="toggleTheme" class="bg-dourado text-cacau px-3 py-2 rounded-xl font-semibold shadow-md hover:bg-yellow-500 transition">
+      🌙 Modo Escuro
+    </button>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="flex items-center justify-center py-8 bg-marrom border-b-4 border-dourado">
+    <img src="./img/cacau-show-logo.svg" alt="Logo" class="h-24 w-auto">
+
+    <h1 class="text-3xl font-semibold text-dourado tracking-wide animate-fadeInUp"></h1>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="max-w-3xl mx-auto my-10 bg-marrom rounded-2xl shadow-2xl border border-dourado p-6 sm:p-10">
+
+    <!-- Seção Cafés -->
+    <section class="mb-10 animate-fadeInUp">
+      <h2 class="text-2xl text-dourado border-b-2 border-creme pb-2 mb-4 font-semibold flex items-center gap-2 hover:text-yellow-400 transition">
+        ☕ Cafés
+      </h2>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Espresso (50mL)</span><span class="font-bold">R$ 8,90</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Filtrado (100mL)</span><span class="font-bold">R$ 8,90</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Café com Leite (80mL)</span><span class="font-bold">R$ 9,90</span></div>
+    </section>
+
+    <!-- Seção Chocolates e Chás -->
+    <section class="mb-10 animate-fadeInUp">
+      <h2 class="text-2xl text-dourado border-b-2 border-creme pb-2 mb-4 font-semibold flex items-center gap-2 hover:text-yellow-400 transition">
+        🍫 Chocolates e Chás
+      </h2>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Chás (Camomila, Capim-Cidreira, Hortelã) - 100mL</span><span class="font-bold">R$ 7,90</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Chocolate Quente Tradicional (80mL)</span><span class="font-bold">R$ 9,90</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Chocolate Quente IaCreme (80mL)</span><span class="font-bold">R$ 11,50</span></div>
+    </section>
+
+    <!-- Seção Cappuccinos -->
+    <section class="mb-10 animate-fadeInUp">
+      <h2 class="text-2xl text-dourado border-b-2 border-creme pb-2 mb-4 font-semibold flex items-center gap-2 hover:text-yellow-400 transition">
+        ☕ Cappuccinos
+      </h2>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Tradicional (80mL)</span><span class="font-bold">R$ 8,50</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>IaCreme (80mL)</span><span class="font-bold">R$ 10,50</span></div>
+    </section>
+
+    <!-- Seção Sobremesas -->
+    <section class="animate-fadeInUp">
+      <h2 class="text-2xl text-dourado border-b-2 border-creme pb-2 mb-4 font-semibold flex items-center gap-2 hover:text-yellow-400 transition">
+        🍰 Sobremesas
+      </h2>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Fondue Morango</span><span class="font-bold">R$ 23,90</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Fondue Frutas</span><span class="font-bold">R$ 23,90</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Petit Gâteau</span><span class="font-bold">R$ 34,90</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Waffle Simples (Canela e açúcar opcional)</span><span class="font-bold">R$ 15,90</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Adicional de Fruta</span><span class="font-bold">R$ 5,00</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Adicional de Chocolate</span><span class="font-bold">R$ 8,60</span></div>
+      <div class="flex justify-between py-1 text-lg hover:scale-[1.02] transition"><span>Adicional de Sorvete</span><span class="font-bold">R$ 5,00</span></div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="bg-marrom text-center py-6 border-t border-dourado text-creme text-sm">
+    © 2025 CacauShow — Todos os direitos reservados. Carajás Tabuleiro - Av. Durval de Góes Monteiro, 1896 - Tabuleiro do Martins, Maceió - AL CEP 57061-000
+  </footer>
+
+  <!-- Script para alternar modo claro/escuro -->
+  <script>
+    const toggle = document.getElementById('toggleTheme');
+    toggle.addEventListener('click', () => {
+      document.body.classList.toggle('bg-creme');
+      document.body.classList.toggle('text-cacau');
+      toggle.textContent = document.body.classList.contains('bg-creme') ? '☀️ Modo Claro' : '🌙 Modo Escuro';
+    });
+  </script>
+
+</body>
+</html>
